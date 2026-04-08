@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Lavish Wedding Lounge</title>
+    <meta name="description" content="Stunning wedding photos from Lavish Wedding Lounge. Real weddings, ceremonies, receptions, and decor inspiration.">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="lavishlogo.jpg" type="image/jpeg">
+</head>
+<body>
+    <!-- Header with BIGGER Logo -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <img src="lavishlogo.jpg" alt="Lavish Wedding Lounge Logo" class="logo-img">
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <a href="contact.html" class="cta-btn">Book Now</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Gallery Section -->
+    <section class="hero-gallery">
+        <div class="hero-overlay">
+            <img src="69.jpg" alt="Wedding Clothing Showcase" class="hero-bg-image">
+        </div>
+        <div class="container">
+            <div class="hero-gallery-content">
+                <h1 class="hero-gallery-title">Clothing Gallery</h1>
+                <p class="hero-gallery-subtitle">Quality Fabrics,Quality Wears</p>
+                <div class="gallery-stats">
+                    <span class="stat-badge">8 Featured</span>
+                    <span class="stat-badge">Trendy Fashion</span>
+                    <span class="stat-badge">High Resolution</span><br>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-filter-section">
+        <div class="container">
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All Photos</button>
+                <button class="filter-btn" data-filter="ceremony">Ceremony</button>
+                <button class="filter-btn" data-filter="reception">Reception</button>
+                <button class="filter-btn" data-filter="decor">Decor</button>
+                <button class="filter-btn" data-filter="couple">Dresscode</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Gallery Grid -->
+    <section class="gallery-grid-section">
+        <div class="container">
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Photo 1 - Ceremony -->
+                <div class="gallery-item ceremony" data-category="ceremony">
+                    <img src="1.jpg" alt="Grand Wedding Ceremony" data-lightbox="gallery">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <div class="gallery-info">
+                            <h4>Grand Ceremony</h4>
+                            <span>Ceremony</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 2 - Reception -->
+                <div class="gallery-item reception" data-category="reception">
+                    <img src="2.jpg" alt="Luxury Reception Setup" data-lightbox="gallery">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <div class="gallery-info">
+                            <h4>Luxury Reception</h4>
+                            <span>Reception</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 3 - Decor -->
+                <div class="gallery-item decor" data-category="decor">
+                    <img src="3.jpg" alt="Floral Decorations" data-lightbox="gallery">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <div class="gallery-info">
+                            <h4>Floral Masterpiece</h4>
+                            <span>Decor</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 4 - Couple -->
+                <div class="gallery-item couple" data-category="couple">
+                    <img src="4.jpg" alt="Newlyweds Portrait" data-lightbox="gallery">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <div class="gallery-info">
+                            <h4>Ceremony</h4>
+                            <span>Dresscode</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 5 - Ceremony Detail -->
+                <div class="gallery-item ceremony" data-category="ceremony">
+                    <img src="5.jpg" alt="Aisle Decor" data-lightbox="gallery">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <div class="gallery-info">
+                            <h4>Aisle Magic</h4>
+                            <span>Ceremony</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 6 - Reception Table -->
+                <div class="gallery-item reception" data-category="reception">
+                    <img src="6.jpg" alt="Reception Table Setup" data-lightbox="gallery">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <div class="gallery-info">
+                            <h4>Table Perfection</h4>
+                            <span>Reception</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 7 - Decor Detail -->
+                <div class="gallery-item decor" data-category="decor">
+                    <img src="7.jpg" alt="Wedding Cake Display" data-lightbox="gallery">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <div class="gallery-info">
+                            <h4>BANDGALA</h4>
+                            <span>Classics</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 8 - Couple Moment -->
+                <div class="gallery-item couple" data-category="couple">
+                    <img src="8.jpg" alt="First Dance" data-lightbox="gallery">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <div class="gallery-info">
+                            <h4>Kurta</h4>
+                            <span>Traditional</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed Teaser -->
+    <section class="instagram-teaser">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Follow Our Instagram</h2>
+                <p class="section-subtitle">More inspiration daily @mr.lavish_wedding_lounge</p>
+            </div>
+            <div class="insta-grid">
+                <a href="https://www.instagram.com/mr.lavish_wedding_lounge/" target="_blank" class="insta-item">
+                    <i class="fab fa-instagram"></i>
+                    <span>Follow for more</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+  
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer with BIGGER Logo -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="lavishlogo.jpg" alt="Logo" class="footer-logo">
+                    <p>Your Dream Wedding Wear, Our Passion</p>
+                    <a href="https://www.instagram.com/mr.lavish_wedding_lounge/" target="_blank" class="instagram-link">
+                        <i class="fab fa-instagram"></i> @mr.lavish_wedding_lounge
+                    </a>
+                </div>                           </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lavish Wedding Lounge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Gallery Filter JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Update active button
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    const filterValue = btn.getAttribute('data-filter');
+
+                    galleryItems.forEach(item => {
+                        if (filterValue === 'all' || item.classList.contains(filterValue)) {
+                            item.style.opacity = '1';
+                            item.style.transform = 'scale(1)';
+                            item.style.visibility = 'visible';
+                        } else {
+                            item.style.opacity = '0';
+                            item.style.transform = 'scale(0.8)';
+                            item.style.visibility = 'hidden';
+                        }
+                    });
+                });
+            });
+
+            // Smooth animations for gallery items
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            galleryItems.forEach(item => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateY(50px)';
+                item.style.transition = 'all 0.6s ease';
+                observer.observe(item);
+            });
+        });
+    </script>
+</body>
+</html>
